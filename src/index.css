@@ -1,0 +1,70 @@
+/* =========================================
+   index.css – Styles globaux du portfolio
+   ========================================= */
+
+/* --- Directives Tailwind ---
+   Ces 3 lignes sont OBLIGATOIRES pour que Tailwind fonctionne.
+   @tailwind base      → styles de base (reset CSS)
+   @tailwind components → classes de composants
+   @tailwind utilities  → toutes les classes utilitaires (mx-auto, flex…) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- Styles globaux de base --- */
+@layer base {
+  /* On applique le scroll smooth à toute la page
+     → les liens d'ancrage (#about, #projets…) défilent en douceur */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* On définit la couleur de fond et de texte par défaut du body */
+  body {
+    /* subpixel-antialiased : rendu plus épais et lisible que antialiased */
+    @apply bg-light text-dark font-sans subpixel-antialiased;
+  }
+
+  /* Tous les titres h1→h3 en gras par défaut */
+  h1, h2, h3 {
+    @apply font-bold;
+  }
+}
+
+/* --- Classes réutilisables (Tailwind Components) ---
+   @layer components permet de créer ses propres classes Tailwind
+   qu'on peut utiliser dans les JSX comme n'importe quelle classe Tailwind */
+@layer components {
+  /* .section-title : style standard pour les titres de section */
+  .section-title {
+    @apply text-3xl md:text-4xl font-extrabold text-dark mb-4;
+  }
+
+  /* .section-subtitle : petit texte de description sous un titre */
+  .section-subtitle {
+    @apply text-dark text-lg mb-12 max-w-xl mx-auto;
+  }
+
+  /* .btn-primary : bouton principal bleu */
+  .btn-primary {
+    @apply inline-block bg-primary text-white font-semibold px-6 py-3 rounded-lg
+           hover:bg-blue-700 transition-colors duration-200 cursor-pointer;
+  }
+
+  /* .btn-outline : bouton avec contour, sans fond */
+  .btn-outline {
+    @apply inline-block border-2 border-primary text-primary font-semibold
+           px-6 py-3 rounded-lg hover:bg-primary hover:text-white
+           transition-colors duration-200 cursor-pointer;
+  }
+
+  /* .card : carte blanche avec ombre et coins arrondis */
+  .card {
+    @apply bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition-shadow duration-300;
+  }
+
+  /* .section-padding : espacement vertical standard pour chaque section */
+  .section-padding {
+    @apply py-20 px-6 md:px-12 lg:px-24;
+  }
+}

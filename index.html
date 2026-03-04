@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Permet au site d'être responsive sur mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Favicon affiché dans l'onglet du navigateur -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Police Google "Inter" chargée depuis le CDN Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Mon Portfolio – Développeur Full Stack</title>
+  </head>
+  <body>
+    <!-- Vite/React va injecter toute l'application React dans cette div -->
+    <div id="root"></div>
+
+    <!-- Point d'entrée JS : Vite charge src/main.jsx en premier -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

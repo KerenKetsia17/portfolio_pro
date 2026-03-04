@@ -1,0 +1,16 @@
+# Dépendances — jamais commitées, trop lourdes
+node_modules/
+
+# Dossier de build généré par Vite
+dist/
+
+# Fichiers de cache Vite
+.vite/
+
+# Variables d'environnement locales (mots de passe, clés API…)
+.env
+.env.local
+
+# Fichiers système Windows/Mac
+Thumbs.db
+.DS_Store
