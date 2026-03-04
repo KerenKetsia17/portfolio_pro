@@ -9,24 +9,22 @@ function Hero() {
     // bg-gradient... → dégradé léger du blanc vers le bleu très pâle
     <section
       id="hero"
-      className="min-h-screen flex items-center justify-center pt-24 section-padding
-                 bg-white"
+      className="min-h-screen flex items-center justify-center pt-24 section-padding bg-light"
     >
-      {/* Conteneur interne centré, largeur max 2xl */}
+      {/* Conteneur interne centré, largeur max 4xl */}
       <div className="max-w-4xl mx-auto text-center">
 
-        {/* Petit badge "Disponible" discret */}
-        <span className="inline-flex items-center gap-2 bg-gray-100 text-gray-700
-                         text-xs font-semibold px-4 py-1.5 rounded-full mb-6">
-          {/* Petit cercle vert clignotant (animate-ping) */}
-          <span className="w-2 h-2 bg-green-500 rounded-full animate-ping"></span>
+        {/* Badge "Disponible" – fond surface sombre, bord discret */}
+        <span className="inline-flex items-center gap-2 bg-surface text-muted
+                         text-xs font-semibold px-4 py-1.5 rounded-full mb-6 border border-white/10">
+          <span className="w-2 h-2 bg-green-400 rounded-full animate-ping"></span>
           Disponible pour un poste / freelance
         </span>
 
-        {/* Titre principal H1 – Noir profond pour une netteté maximale */}
-        <h1 className="text-5xl md:text-7xl font-black text-slate-900 leading-tight mb-6">
+        {/* Titre principal H1 – texte clair sur fond sombre */}
+        <h1 className="text-5xl md:text-7xl font-black text-dark leading-tight mb-6">
           Salut, je suis{' '}
-          <span className="text-indigo-600">Kéren Ketsia ABANG</span>
+          <span className="text-primary">Kéren Ketsia ABANG</span>
         </h1>
 
         <p className="text-dark font-bold text-xl md:text-2xl mb-4">
@@ -39,12 +37,12 @@ function Hero() {
           d'applications mobiles. Passionnée par les technologies modernes et le travail en équipe.
         </p>
 
-        {/* Groupe de boutons - On reste sur l'indigo */}
+        {/* Groupe de boutons - accent primary (violet) */}
         <div className="flex flex-wrap gap-4 justify-center mb-12">
-          <a href="#projects" className="bg-indigo-600 text-white font-bold px-8 py-4 rounded-lg hover:bg-indigo-700 transition shadow-lg">
+          <a href="#projects" className="bg-primary text-white font-bold px-8 py-4 rounded-lg hover:bg-secondary transition shadow-lg shadow-primary/20">
             Voir mes projets
           </a>
-          <a href="#contact" className="border-2 border-slate-200 text-slate-700 font-bold px-8 py-4 rounded-lg hover:bg-slate-50 transition">
+          <a href="#contact" className="border-2 border-white/20 text-dark font-bold px-8 py-4 rounded-lg hover:bg-surface transition">
             Me contacter
           </a>
         </div>
@@ -59,10 +57,10 @@ function Hero() {
             rel="noopener noreferrer"
             aria-label="GitHub"
             className="flex items-center justify-center w-12 h-12 rounded-full
-                       bg-slate-100 text-slate-700 hover:bg-indigo-600 hover:text-white
-                       transition-all duration-200 shadow-sm"
+                       bg-surface text-muted hover:bg-primary hover:text-white
+                       transition-all duration-200 border border-white/10"
           >
-            {/* Icône GitHub en SVG — w-6 h-6 pour bien remplir le cercle */}
+            {/* Icône GitHub en SVG — w-6 h-6 pour bien remplir le cercle */}}
             <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
               <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577
                        0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756
@@ -84,8 +82,8 @@ function Hero() {
             rel="noopener noreferrer"
             aria-label="LinkedIn"
             className="flex items-center justify-center w-12 h-12 rounded-full
-                       bg-slate-100 text-slate-700 hover:bg-indigo-600 hover:text-white
-                       transition-all duration-200 shadow-sm"
+                       bg-surface text-muted hover:bg-primary hover:text-white
+                       transition-all duration-200 border border-white/10"
           >
             <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
               <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136
@@ -103,8 +101,8 @@ function Hero() {
             href="mailto:kabagheisidk@groupeisi.com"
             aria-label="Email"
             className="flex items-center justify-center w-12 h-12 rounded-full
-                       bg-slate-100 text-slate-700 hover:bg-indigo-600 hover:text-white
-                       transition-all duration-200 shadow-sm"
+                       bg-surface text-muted hover:bg-primary hover:text-white
+                       transition-all duration-200 border border-white/10"
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round"

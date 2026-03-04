@@ -82,7 +82,7 @@ function Contact() {
   }
 
   return (
-    <section id="contact" className="bg-white section-padding scroll-mt-16 min-h-screen flex flex-col justify-center">
+    <section id="contact" className="bg-surface section-padding scroll-mt-16 min-h-screen flex flex-col justify-center">
 
       <div className="max-w-6xl mx-auto">
 
@@ -110,7 +110,7 @@ function Contact() {
               {INFOS.map((info) => (
                 <li key={info.label} className="flex items-center gap-4">
                   {/* Icône dans un cercle bleu pale */}
-                  <div className="w-10 h-10 bg-blue-50 text-primary rounded-xl flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 bg-primary/20 text-primary rounded-xl flex items-center justify-center shrink-0">
                     {info.icon}
                   </div>
                   <div>
@@ -218,9 +218,9 @@ function Contact() {
                   required
                   rows={5}             // hauteur de base en lignes
                   placeholder="Bonjour, je souhaite discuter de…"
-                  className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm
-                             text-dark placeholder-muted focus:outline-none focus:ring-2
-                             focus:ring-primary/30 focus:border-primary transition resize-none"
+                  className="w-full border border-white/10 bg-light rounded-lg px-4 py-2.5 text-sm
+                             text-dark placeholder:text-muted focus:outline-none focus:ring-2
+                             focus:ring-primary/40 focus:border-primary transition resize-none"
                 />
               </div>
 

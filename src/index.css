@@ -21,13 +21,12 @@
 
   /* On définit la couleur de fond et de texte par défaut du body */
   body {
-    /* subpixel-antialiased : rendu plus épais et lisible que antialiased */
     @apply bg-light text-dark font-sans subpixel-antialiased;
   }
 
   /* Tous les titres h1→h3 en gras par défaut */
   h1, h2, h3 {
-    @apply font-bold;
+    @apply font-bold text-dark;
   }
 }
 
@@ -48,19 +47,18 @@
   /* .btn-primary : bouton principal bleu */
   .btn-primary {
     @apply inline-block bg-primary text-white font-semibold px-6 py-3 rounded-lg
-           hover:bg-blue-700 transition-colors duration-200 cursor-pointer;
+           hover:bg-secondary transition-colors duration-200 cursor-pointer;
   }
 
-  /* .btn-outline : bouton avec contour, sans fond */
   .btn-outline {
     @apply inline-block border-2 border-primary text-primary font-semibold
            px-6 py-3 rounded-lg hover:bg-primary hover:text-white
            transition-colors duration-200 cursor-pointer;
   }
 
-  /* .card : carte blanche avec ombre et coins arrondis */
   .card {
-    @apply bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition-shadow duration-300;
+    @apply bg-surface rounded-2xl shadow-md p-6 hover:shadow-xl transition-shadow duration-300
+           border border-white/5;
   }
 
   /* .section-padding : espacement vertical standard pour chaque section */

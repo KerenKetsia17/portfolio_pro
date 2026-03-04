@@ -12,13 +12,14 @@ export default {
   theme: {
     extend: {
       // On étend le thème par défaut de Tailwind
-      // On ajoute une palette de couleurs personnalisée
+      // Palette dark doux élégant
       colors: {
-        primary: "#2563EB",   // bleu principal (boutons, accents)
-        secondary: "#7C3AED", // violet secondaire
-        dark: "#0a0a0a",      // noir pur (texte principal)
-        light: "#F8FAFC",     // blanc cassé (fond de page)
-        muted: "#1e293b",     // gris très foncé (texte secondaire lisible)
+        primary:   "#6366F1",   // violet/indigo doux (accent, boutons)
+        secondary: "#4F46E5",   // violet hover
+        dark:      "#E2E8F0",   // texte principal clair
+        light:     "#0F172A",   // fond bleu nuit profond
+        surface:   "#1E293B",   // fond cartes / sections alternées
+        muted:     "#94A3B8",   // texte secondaire
       },
 
       // On ajoute une police personnalisée pour les titres

@@ -73,7 +73,7 @@ function Skills() {
                     </div>
 
                     {/* Barre de fond gris */}
-                    <div className="w-full bg-gray-100 rounded-full h-2">
+                    <div className="w-full bg-light rounded-full h-2">
                       {/* Barre colorée dont la largeur correspond au level
                           style={{ width: `${skill.level}%` }} : style inline React
                           On ne peut pas écrire w-[90%] dynamiquement en Tailwind pur
@@ -105,9 +105,9 @@ function Skills() {
                 <span
                   key={tech}
                   // Classes de badge : fond bleu clair, texte bleu, coins arrondis
-                  className="bg-blue-50 text-primary text-sm font-medium px-4 py-1.5 rounded-full
-                             border border-blue-100 hover:bg-primary hover:text-white
-                             transition-colors cursor-default"
+                  className={`bg-primary/20 text-primary text-sm font-medium px-4 py-1.5 rounded-full
+                             border border-primary/30 hover:bg-primary hover:text-white
+                             transition-colors cursor-default`}
                 >
                   {tech}
                 </span>

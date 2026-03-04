@@ -51,7 +51,7 @@ function Experience() {
         <div className="relative">
 
           {/* Ligne verticale centrale (visible uniquement sur md+) */}
-          <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-gray-200 -translate-x-1/2"></div>
+          <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-white/10 -translate-x-1/2"></div>
 
           {/* On boucle sur les entrées de la timeline */}
           {TIMELINE.map((item, index) => (
@@ -99,7 +99,7 @@ function Experience() {
                 {/* Tags */}
                 <div className={`flex flex-wrap gap-1.5 ${index % 2 === 0 ? 'md:justify-end' : ''}`}>
                   {item.tags.map((tag) => (
-                    <span key={tag} className="text-xs bg-gray-100 text-dark px-2 py-0.5 rounded">
+                    <span key={tag} className="text-xs bg-light text-muted px-2 py-0.5 rounded border border-white/10">
                       {tag}
                     </span>
                   ))}

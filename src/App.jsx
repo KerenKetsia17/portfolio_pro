@@ -23,7 +23,7 @@ function App() {
       </main>
 
       {/* Pied de page */}
-      <footer className="text-center py-6 text-muted text-sm bg-white border-t border-gray-100">
+      <footer className="text-center py-6 text-muted text-sm bg-surface border-t border-white/10">
         {/* new Date().getFullYear() affiche automatiquement l'année en cours */}
         © {new Date().getFullYear()} Mon Portfolio. Tous droits réservés.
       </footer>

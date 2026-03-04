@@ -15,7 +15,6 @@ const PROJECTS = [
                + 'Affichage en temps réel des positions des véhicules, gestion des itinéraires '
                + 'et points d\'arrêt avec mise à jour dynamique des trajets.',
     tags:        ['Flutter', 'Firebase', 'OpenStreetMap API'],
-    github:      'https://github.com/',
     demo:        null,
     color:       'bg-indigo-500',
   },
@@ -24,7 +23,6 @@ const PROJECTS = [
     description: 'Système de messagerie instantanée avec gestion des utilisateurs, '
                + 'des conversations et envoi/réception de messages en temps réel.',
     tags:        ['Java JEE', 'Servlet', 'JSP', 'MySQL'],
-    github:      'https://github.com/',
     demo:        null,
     color:       'bg-violet-500',
   },
@@ -33,7 +31,6 @@ const PROJECTS = [
     description: 'Application web de gestion des candidatures avec orientation automatique '
                + 'selon la note (ex : note > 14 → filière GL), dashboard admin et CRUD des filières.',
     tags:        ['PHP', 'Laravel', 'Blade', 'MySQL'],
-    github:      'https://github.com/',
     demo:        null,
     color:       'bg-emerald-500',
   },
@@ -41,7 +38,7 @@ const PROJECTS = [
 
 function Projects() {
   return (
-    <section id="projects" className="bg-white section-padding scroll-mt-16 min-h-screen flex flex-col justify-center">
+    <section id="projects" className="bg-surface section-padding scroll-mt-16 min-h-screen flex flex-col justify-center">
 
       <div className="max-w-6xl mx-auto">
 
@@ -60,7 +57,7 @@ function Projects() {
             // Chaque projet est une carte avec la classe .card (définie dans index.css)
             // flex flex-col  → on met les éléments en colonne
             // group          → permet d'utiliser group-hover:... sur les enfants
-            <div key={project.title} className="card flex flex-col group p-0 overflow-hidden">
+            <div key={project.title} className="card flex flex-col group p-0 overflow-hidden border border-white/10">
 
               {/* Bandeau coloré en haut de la carte → couleur unique par projet */}
               <div className={`${project.color} h-2 w-full`}></div>
@@ -84,7 +81,7 @@ function Projects() {
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="text-xs bg-gray-100 text-dark font-medium px-2.5 py-1 rounded-md"
+                      className="text-xs bg-light text-muted font-medium px-2.5 py-1 rounded-md"
                     >
                       {tag}
                     </span>
@@ -146,7 +143,7 @@ function Projects() {
         {/* Bouton vers le profil GitHub complet */}
         <div className="text-center mt-12">
           <a
-            href="https://github.com/"
+            href="https://github.com/KerenKetsia17/"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-outline"
@@ -154,7 +151,6 @@ function Projects() {
             Voir plus sur GitHub →
           </a>
         </div>
-
       </div>
     </section>
   )

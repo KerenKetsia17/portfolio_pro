@@ -16,7 +16,7 @@ function About() {
   return (
     // id="about" → cible du lien de navigation
     // bg-white    → fond blanc (contraste avec le hero en dégradé)
-    <section id="about" className="bg-white section-padding scroll-mt-16 min-h-screen flex flex-col justify-center">
+    <section id="about" className="bg-surface section-padding scroll-mt-16 min-h-screen flex flex-col justify-center">
 
       {/* Conteneur centré */}
       <div className="max-w-6xl mx-auto">
@@ -43,7 +43,7 @@ function About() {
                 max-w-sm      → largeur max 384px */}
             <div className="relative w-full max-w-sm aspect-square">
               {/* Carré décoratif derrière la photo (décalé) */}
-              <div className="absolute inset-0 bg-primary/10 rounded-3xl rotate-6"></div>
+              <div className="absolute inset-0 bg-primary/20 rounded-3xl rotate-6"></div>
               {/* Vraie photo de profil */}
               <div className="relative rounded-3xl w-full h-full overflow-hidden shadow-xl">
                 <img
